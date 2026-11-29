@@ -4,4 +4,3 @@
 
 software developer | java | full stack development
 
-[view my portfolio →](https://saisumanthk01.github.io/portfolio/)
