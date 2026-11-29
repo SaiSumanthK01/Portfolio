@@ -5,11 +5,5 @@
 </p>
 
 <p align="center">
-  <a href="https://saisumanthk01.github.io/portfolio/">
-    <strong>view my portfolio →</strong>
-  </a>
-</p>
-
-<p align="center">
   software developer | java | full stack development
 </p>
